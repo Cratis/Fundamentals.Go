@@ -52,6 +52,16 @@
       "Hash": "5C383A551B986DCC7E9083C68822DD1AF59332B371C55A177786812CEBE47140"
     },
     {
+      "Source": "harnesses/copilot/instructions/code-health.instructions.md",
+      "Destination": "harnesses/copilot/instructions/code-health.instructions.md",
+      "Hash": "9C2EE9753D4B54E23DCD15616C25B8D2D92EE7B7CC67A9553D20ECD1009C6CFC"
+    },
+    {
+      "Source": "harnesses/copilot/instructions/code-quality.instructions.md",
+      "Destination": "harnesses/copilot/instructions/code-quality.instructions.md",
+      "Hash": "632843F35871766DAFA4A82B61F901DDE0CD8B64E15EFCB5A1075D1B93F026D1"
+    },
+    {
       "Source": "harnesses/copilot/instructions/cratis-folder-is-configuration.instructions.md",
       "Destination": "harnesses/copilot/instructions/cratis-folder-is-configuration.instructions.md",
       "Hash": "95D1C0F16002A6A1E3BE180A94A7FEAAA2CDABAD7ACE21C6459AA564CDC2BAF7"
@@ -105,6 +115,16 @@
       "Source": "harnesses/copilot/instructions/glossary.instructions.md",
       "Destination": "harnesses/copilot/instructions/glossary.instructions.md",
       "Hash": "B14057551F8DB394821820FD4BAB8FBE326001663210F360E8A5F3C2071279E1"
+    },
+    {
+      "Source": "harnesses/copilot/instructions/go-engineering.instructions.md",
+      "Destination": "harnesses/copilot/instructions/go-engineering.instructions.md",
+      "Hash": "E1657DF150116CAA51A85D6F1F716CD102FB37CE376469D771E97B5CC4A2065E"
+    },
+    {
+      "Source": "harnesses/copilot/instructions/go.instructions.md",
+      "Destination": "harnesses/copilot/instructions/go.instructions.md",
+      "Hash": "1B4FD1794E2113AE4B5F837C48E36FF79900CB32957E7325CA9FBCC9496C892D"
     },
     {
       "Source": "harnesses/copilot/instructions/guards-and-fuses.instructions.md",
@@ -527,6 +547,16 @@
       "Hash": "193D1F86DA08BE432D576E384722BA4FD920C5330F364A285233F47BE6D5A241"
     },
     {
+      "Source": "rules/code-health.md",
+      "Destination": "rules/code-health.md",
+      "Hash": "214DBF69CD9341DC0A358D1607FC87F7D1F9F0B8D7E26B3F02356FC19A476C71"
+    },
+    {
+      "Source": "rules/code-quality.md",
+      "Destination": "rules/code-quality.md",
+      "Hash": "9890033707A3C7ADB0D4C62CCFB51FE8C980090A458CA64DA7886817D34F6D74"
+    },
+    {
       "Source": "rules/cratis-folder-is-configuration.md",
       "Destination": "rules/cratis-folder-is-configuration.md",
       "Hash": "01E47961F3126EF46E6EAD1B4E5FD0E16A1E7D061196D2C37AEB40821B05A35A"
@@ -580,6 +610,16 @@
       "Source": "rules/glossary.md",
       "Destination": "rules/glossary.md",
       "Hash": "55EF6FD0DCFAD45850C5CE620E639EC77318A2AD28CBCDA688DEC21844AD39F3"
+    },
+    {
+      "Source": "rules/go-engineering.md",
+      "Destination": "rules/go-engineering.md",
+      "Hash": "B85B2F84AC379BCB32C8BDC00EFD6C20BAA473384E09CFC052AFB6C52FA71742"
+    },
+    {
+      "Source": "rules/go.md",
+      "Destination": "rules/go.md",
+      "Hash": "C931F2E9EB1B838B6F14D2212778FC0BA32A5692424711DDDA8B7B9E2BBCDF05"
     },
     {
       "Source": "rules/guards-and-fuses.md",
@@ -657,14 +697,29 @@
       "Hash": "5B95EE2B8186E13463DC4C41233CB6D23404C86ACFD25A6C04E97A8ACD2D78E7"
     },
     {
+      "Source": "skills/cratis-arc-connect-storage/references/go.md",
+      "Destination": "skills/cratis-arc-connect-storage/references/go.md",
+      "Hash": "2F7E0F5086A25E45476EFCF89F0467065A64BE4CC1240EAA7361F28D757509AF"
+    },
+    {
       "Source": "skills/cratis-arc-declare-command/SKILL.md",
       "Destination": "skills/cratis-arc-declare-command/SKILL.md",
       "Hash": "957C31CE7FE207EA3FCBEE0228B824BCAA4B40E32A4C60985EBA5B990BF766DE"
     },
     {
+      "Source": "skills/cratis-arc-declare-command/references/go.md",
+      "Destination": "skills/cratis-arc-declare-command/references/go.md",
+      "Hash": "2CC06FC4D6A798D03F2650CD61B194B48F2978316BEF3EA7ADA50E84ADAF7B18"
+    },
+    {
       "Source": "skills/cratis-arc-diagnose-live-query/SKILL.md",
       "Destination": "skills/cratis-arc-diagnose-live-query/SKILL.md",
       "Hash": "BA13190E8E355EB406156CC414A127E43145858B10A54E00E79F3B8D104E9515"
+    },
+    {
+      "Source": "skills/cratis-arc-diagnose-live-query/references/go.md",
+      "Destination": "skills/cratis-arc-diagnose-live-query/references/go.md",
+      "Hash": "360602DB61C390375AA91C3A31BEFE7A6C9FC6DCC9D61371F216613BF1470D79"
     },
     {
       "Source": "skills/cratis-arc-diagnose-live-query/scripts/check-frames.mjs",
@@ -677,9 +732,19 @@
       "Hash": "A8ACEB6BAD4298DB7F9193D7A750A766C0F3236C0D699DBB1ED0F3A679ECAF3A"
     },
     {
+      "Source": "skills/cratis-arc-expose-query/references/go.md",
+      "Destination": "skills/cratis-arc-expose-query/references/go.md",
+      "Hash": "EB429B6A769316D3AA273E00667719E15BD2D03E2C5DFC8617E9CBB95B1AA950"
+    },
+    {
       "Source": "skills/cratis-arc-generate-proxies/SKILL.md",
       "Destination": "skills/cratis-arc-generate-proxies/SKILL.md",
       "Hash": "8889FAD0BBC28716B79DFF058D9088E200750C755C18D34B24F621904BC2DB3F"
+    },
+    {
+      "Source": "skills/cratis-arc-generate-proxies/references/go.md",
+      "Destination": "skills/cratis-arc-generate-proxies/references/go.md",
+      "Hash": "8B5392913A5EB5BFC4ACED33EA4E393CDF46485285A09FEB4EB59EB73C7226D9"
     },
     {
       "Source": "skills/cratis-arc-generate-proxies/scripts/check-proxy.mjs",
@@ -692,14 +757,29 @@
       "Hash": "995DA58F9F6CB4EB30987F5E6E2E70A3A1C0D8DAEE1D6017E9DD019DA2C7E0F7"
     },
     {
+      "Source": "skills/cratis-arc-host-application/references/go.md",
+      "Destination": "skills/cratis-arc-host-application/references/go.md",
+      "Hash": "F798341140DBA019CA09848A839795E337CF690A87C65E496633C115F5EC1DBF"
+    },
+    {
       "Source": "skills/cratis-arc-invoke-command/SKILL.md",
       "Destination": "skills/cratis-arc-invoke-command/SKILL.md",
       "Hash": "2A51525718E3D7FCADDF733978040E98EDDA5FFDFFA2B8DDF7C09E62594C63AD"
     },
     {
+      "Source": "skills/cratis-arc-invoke-command/references/go.md",
+      "Destination": "skills/cratis-arc-invoke-command/references/go.md",
+      "Hash": "0A62AA9556B18ECC8BB36774D614D0745034372720EC753F2E0199E193D67218"
+    },
+    {
       "Source": "skills/cratis-arc-page-query/SKILL.md",
       "Destination": "skills/cratis-arc-page-query/SKILL.md",
       "Hash": "6F4DBB7E4A902D906B93C50EB85BF1797D5B42E6DC8DF10A6443629F791D2CD8"
+    },
+    {
+      "Source": "skills/cratis-arc-page-query/references/go.md",
+      "Destination": "skills/cratis-arc-page-query/references/go.md",
+      "Hash": "2502BD1F7C331FD15F03A5B520A9D172EB7939C5E4AB6B762A5DE1253F09A77B"
     },
     {
       "Source": "skills/cratis-arc-page-query/scripts/check-pages.mjs",
@@ -710,6 +790,11 @@
       "Source": "skills/cratis-arc-validate-command/SKILL.md",
       "Destination": "skills/cratis-arc-validate-command/SKILL.md",
       "Hash": "1E7AC34D1E268497B5F866DEFB9F1F5198E6130E434122AF9FF2E8BA93EA076E"
+    },
+    {
+      "Source": "skills/cratis-arc-validate-command/references/go.md",
+      "Destination": "skills/cratis-arc-validate-command/references/go.md",
+      "Hash": "966FAB77CC8F7BF41582758793D236D332A7C3FC2C046C79254BCCDD93A024DF"
     },
     {
       "Source": "skills/cratis-chronicle-cli-operations/LICENSE",
@@ -747,9 +832,19 @@
       "Hash": "B58628D08E731CB27BFC7A68AE6542132373EA32F3AE862B04CFA3A80D0ABEEC"
     },
     {
+      "Source": "skills/cratis-chronicle-connect-application/references/go.md",
+      "Destination": "skills/cratis-chronicle-connect-application/references/go.md",
+      "Hash": "DF9BECF8CB1F10654D8245FEE30E8953580F04379FE47961CCD097539C6CCB8A"
+    },
+    {
       "Source": "skills/cratis-chronicle-constrain-append/SKILL.md",
       "Destination": "skills/cratis-chronicle-constrain-append/SKILL.md",
       "Hash": "A6AC5874F96CB86F640BCC682BEEE7085DA334F467485844052B98E6218B8700"
+    },
+    {
+      "Source": "skills/cratis-chronicle-constrain-append/references/go.md",
+      "Destination": "skills/cratis-chronicle-constrain-append/references/go.md",
+      "Hash": "13D23EB37F2F95456FCDA5931687F26543256A7E86D6AC65AE25023E9DE031B5"
     },
     {
       "Source": "skills/cratis-chronicle-evolve-event/SKILL.md",
@@ -767,9 +862,19 @@
       "Hash": "ED517648A7E70BFDCB0A0335EFC90D5E89A153D90205F3D0E47F0C10B1C53430"
     },
     {
+      "Source": "skills/cratis-chronicle-evolve-event/references/go.md",
+      "Destination": "skills/cratis-chronicle-evolve-event/references/go.md",
+      "Hash": "52886C221F7365DA199259BC4E8F10455192C2E63E347C778DEB833EAC3345AD"
+    },
+    {
       "Source": "skills/cratis-chronicle-project-view/SKILL.md",
       "Destination": "skills/cratis-chronicle-project-view/SKILL.md",
       "Hash": "304FE1612C5AA7BE902C0D4949102ED6D2CD2F7E10C5883D522B7A0EC7FEEEF3"
+    },
+    {
+      "Source": "skills/cratis-chronicle-project-view/references/go.md",
+      "Destination": "skills/cratis-chronicle-project-view/references/go.md",
+      "Hash": "2FC29A9B9F2506D3C03E720A7F9A51FA65923EB7E8C8D561163D65FCF630E1E6"
     },
     {
       "Source": "skills/cratis-chronicle-protect-decision/SKILL.md",
@@ -777,9 +882,19 @@
       "Hash": "A56624FC4C518DCA4C84EAB50FDD5A73A8AF87CEB628878DD773275E4AC2C133"
     },
     {
+      "Source": "skills/cratis-chronicle-protect-decision/references/go.md",
+      "Destination": "skills/cratis-chronicle-protect-decision/references/go.md",
+      "Hash": "D574218F0A2FA9A0F9896147BD744EC912515DFFB06A8CFD689830E7000A11E1"
+    },
+    {
       "Source": "skills/cratis-chronicle-protect-personal-data/SKILL.md",
       "Destination": "skills/cratis-chronicle-protect-personal-data/SKILL.md",
       "Hash": "E77A850DC240458385AC2DBAFAC95061810CE14728015ACBD3413C3A25C17B5E"
+    },
+    {
+      "Source": "skills/cratis-chronicle-protect-personal-data/references/go.md",
+      "Destination": "skills/cratis-chronicle-protect-personal-data/references/go.md",
+      "Hash": "C934CFC5F32B47C4079EEF93DA750AC0F0C8E2BAD79790AC8475F92FBCE0E50A"
     },
     {
       "Source": "skills/cratis-chronicle-record-event/SKILL.md",
@@ -787,9 +902,19 @@
       "Hash": "F0FDAE090E7376A5F5375EA0E811C1F46D8EB47645D6C113408F7CF8E56B8A01"
     },
     {
+      "Source": "skills/cratis-chronicle-record-event/references/go.md",
+      "Destination": "skills/cratis-chronicle-record-event/references/go.md",
+      "Hash": "20BCC13DF535722B16CA1AD5C736E85E57AD27F0FBE5377BC106C5888A17A6B6"
+    },
+    {
       "Source": "skills/cratis-chronicle-reduce-state/SKILL.md",
       "Destination": "skills/cratis-chronicle-reduce-state/SKILL.md",
       "Hash": "10E7BDA66A0FE1833B7D4C6590D3FD721F53E543ADA577A9B6964B532590AAB3"
+    },
+    {
+      "Source": "skills/cratis-chronicle-reduce-state/references/go.md",
+      "Destination": "skills/cratis-chronicle-reduce-state/references/go.md",
+      "Hash": "F51652A2D83E228AE947BB9510F2E9D499DB31B67277640B75497CFD6146AB49"
     },
     {
       "Source": "skills/cratis-ci-pipeline-performance/LICENSE",
@@ -1147,6 +1272,11 @@
       "Hash": "C20FD4FF9DBA0808B31E2B26441CC1C29235A14BD63B22B9A47CB6EF32C2C6F0"
     },
     {
+      "Source": "skills/cratis-engineering-local-cross-repo-verification/references/go-jvm-python-elixir.md",
+      "Destination": "skills/cratis-engineering-local-cross-repo-verification/references/go-jvm-python-elixir.md",
+      "Hash": "5B9752037B2CFCA8A3D4E018362DEFB1E1823FB5E773899DA539D49111286F88"
+    },
+    {
       "Source": "skills/cratis-engineering-local-cross-repo-verification/references/helper-runbook.md",
       "Destination": "skills/cratis-engineering-local-cross-repo-verification/references/helper-runbook.md",
       "Hash": "ACC8DC5782807ED539823522265CA52375F0A8AB4B2D114BCB32DD2B2B9A25BB"
@@ -1285,6 +1415,11 @@
       "Source": "skills/cratis-fundamentals-name-value/SKILL.md",
       "Destination": "skills/cratis-fundamentals-name-value/SKILL.md",
       "Hash": "C42DB134EB29B381CBDECD61054DF55DA5948EDDEF5F13C6C2F53EF2AEE68410"
+    },
+    {
+      "Source": "skills/cratis-fundamentals-name-value/references/go.md",
+      "Destination": "skills/cratis-fundamentals-name-value/references/go.md",
+      "Hash": "E844C186B41AC87A9262331FDF0A007CDE49918F00AA0946FEE299FE66FBAEAD"
     },
     {
       "Source": "skills/cratis-fundamentals-telemetry/SKILL.md",
@@ -1495,6 +1630,11 @@
       "Source": "skills/cratis-specifications-exercise-backend/SKILL.md",
       "Destination": "skills/cratis-specifications-exercise-backend/SKILL.md",
       "Hash": "C0F98062FBAD397D777D3A0FC39D8A7B91FE3D4CC2F6A755F1F1C6657ED2D029"
+    },
+    {
+      "Source": "skills/cratis-specifications-exercise-backend/references/go.md",
+      "Destination": "skills/cratis-specifications-exercise-backend/references/go.md",
+      "Hash": "B704F4B92C4AD6FBBABAD0B3C1BB125F8A1B66D3208B5A09A39F3172C0201A7A"
     },
     {
       "Source": "skills/cratis-technical-examples/LICENSE",
