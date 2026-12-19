@@ -1,6 +1,6 @@
 ---
 title: Keep domain identity in a JSON round trip
-description: Install Fundamentals.Go v0.3.2, define a UUID-backed author ID and preserve its domain identity through a complete encoding/json round trip in Go.
+description: Install Fundamentals.Go v0.3.3, define a UUID-backed author ID and preserve its domain identity through a complete encoding/json round trip in Go.
 ---
 
 <!-- Copyright (c) Cratis. All rights reserved. -->
@@ -11,7 +11,7 @@ program. In this tutorial you define an `AuthorID`, encode an author as JSON,
 and decode it without losing either the value or its Go type. No container,
 server or C# knowledge is required.
 
-This tutorial targets Fundamentals.Go **v0.3.2**.
+This tutorial targets Fundamentals.Go **v0.3.3**.
 Minor v0 releases may contain breaking API changes, with migration notes. This example uses only the
 standard-library-only root module.
 
@@ -24,7 +24,7 @@ see [release status](releases.md):
 mkdir author-example
 cd author-example
 go mod init example.com/author-example
-go get github.com/cratis/fundamentals.go@v0.3.2
+go get github.com/cratis/fundamentals.go@v0.3.3
 ```
 
 Use the lowercase import path even though the GitHub repository name has capital

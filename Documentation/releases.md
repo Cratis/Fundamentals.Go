@@ -6,12 +6,15 @@ description: Review Fundamentals.Go release history and publication rules, inclu
 <!-- Copyright (c) Cratis. All rights reserved. -->
 <!-- Licensed under the MIT license. See LICENSE file in the project root for full license information. -->
 
-This documentation targets **v0.3.2**, published at commit `7279ee0`.
+This documentation targets **v0.3.3**, published at commit `ad261a3`.
 Consult the [release list](https://github.com/Cratis/Fundamentals.Go/releases)
 for published tags. The release workflow assigns each release commit and tag
 after the authorized merge; verify publication rather than inferring it from
 a merge alone.
 
+[v0.3.3](https://github.com/Cratis/Fundamentals.Go/releases/tag/v0.3.3) changes no
+public API; it improves the package documentation summary on pkg.go.dev and links
+the README to the documentation on cratis.io.
 [v0.3.2](https://github.com/Cratis/Fundamentals.Go/releases/tag/v0.3.2) stabilizes
 constructor-planning diagnostics for duplicate aliased existing registrations
 when registration order changes. Duplicate registrations still fail.
@@ -98,7 +101,7 @@ Each `nested` entry has an explicit `dir` and boolean `publish` policy.
 1. Create `tools/go.mod` or `integrations/<name>/go.mod` with module path
    `github.com/cratis/fundamentals.go/<directory>`. Use lowercase relative
    directories; modules cannot contain other modules.
-2. Require a **published stable root version**, such as the released `v0.3.2`.
+2. Require a **published stable root version**, such as the released `v0.3.3`.
    Pseudo-versions, workspaces and `replace` directives are not a substitute. If the tool needs new root APIs, release the root first.
 3. Add the exact directory to `nested` in the same change. For example, the
    following illustrative configuration includes two publishable modules and
